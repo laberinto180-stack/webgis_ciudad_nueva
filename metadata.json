@@ -1,0 +1,6 @@
+{
+  "name": "WEBGIS CIUDAD NUEVA",
+  "description": "Geoportal municipal del distrito de Ciudad Nueva, Tacna. Consulta capas de interés, seguridad y herramientas SIG.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
